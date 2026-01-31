@@ -1,0 +1,5 @@
+{
+  "name": "Asteroid Dodge",
+  "description": "A minimalist 2D arcade game with a unique hold-to-play control scheme and crisp black-and-white aesthetics.",
+  "requestFramePermissions": []
+}
